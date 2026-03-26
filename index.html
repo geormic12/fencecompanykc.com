@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fence Company KC | Kansas City's Premier Fence Contractor</title>
+  <meta name="description" content="Professional fence installation in Kansas City. Get an instant quote for wood, iron, chain link, and specialty fencing. A division of Integrity Construction KC.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { 50: '#f0f3f9', 100: '#dae1f0', 200: '#b3c2e0', 300: '#8da3d1', 400: '#5c78b5', 500: '#3a5a9e', 600: '#2a4478', 700: '#1B2A4A', 800: '#141f38', 900: '#0d1526' },
+            gold: { 50: '#fdf9ed', 100: '#f9f0d0', 200: '#f3e0a1', 300: '#ecd06d', 400: '#e2bc3e', 500: '#C9A84C', 600: '#a8872a', 700: '#7f6620', 800: '#5c4a18', 900: '#3a2f10' },
+            bronze: { 500: '#8B6F47', 600: '#725a38' }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-white text-gray-800 font-['Inter',sans-serif]">
+
+  <!-- NAVIGATION -->
+  <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 bg-navy-700/95 backdrop-blur-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <div class="flex items-center gap-3">
+          <img src="logo.png" alt="Fence Company KC" class="h-14 w-auto rounded">
+          <div class="hidden sm:block">
+            <span class="text-gold-400 font-bold text-xl tracking-wide">FENCE COMPANY</span>
+            <span class="text-white font-bold text-xl ml-1">KC</span>
+          </div>
+        </div>
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#services" class="text-gray-200 hover:text-gold-400 transition font-medium">Services</a>
+          <a href="#why-us" class="text-gray-200 hover:text-gold-400 transition font-medium">Why Us</a>
+          <a href="#about" class="text-gray-200 hover:text-gold-400 transition font-medium">About</a>
+          <a href="#testimonials" class="text-gray-200 hover:text-gold-400 transition font-medium">Reviews</a>
+          <a href="#quote" class="bg-gold-500 hover:bg-gold-600 text-navy-700 font-bold px-6 py-3 rounded-lg transition transform hover:scale-105 shadow-lg">
+            GET INSTANT QUOTE
+          </a>
+        </div>
+        <button id="mobile-menu-btn" class="md:hidden text-white">
+          <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-navy-800 border-t border-navy-600">
+      <div class="px-4 py-4 space-y-3">
+        <a href="#services" class="block text-gray-200 hover:text-gold-400 font-medium py-2">Services</a>
+        <a href="#why-us" class="block text-gray-200 hover:text-gold-400 font-medium py-2">Why Us</a>
+        <a href="#about" class="block text-gray-200 hover:text-gold-400 font-medium py-2">About</a>
+        <a href="#testimonials" class="block text-gray-200 hover:text-gold-400 font-medium py-2">Reviews</a>
+        <a href="#quote" class="block bg-gold-500 text-navy-700 font-bold px-6 py-3 rounded-lg text-center mt-2">GET INSTANT QUOTE</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="relative min-h-screen flex items-center justify-center bg-navy-700 overflow-hidden pt-20">
+    <div class="absolute inset-0 bg-gradient-to-br from-navy-900 via-navy-700 to-navy-800"></div>
+    <div class="absolute inset-0 opacity-10" style="background-image: url('data:image/svg+xml,%3Csvg width=&quot;60&quot; height=&quot;60&quot; viewBox=&quot;0 0 60 60&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;%3E%3Cg fill=&quot;none&quot; fill-rule=&quot;evenodd&quot;%3E%3Cg fill=&quot;%23C9A84C&quot; fill-opacity=&quot;0.15&quot;%3E%3Cpath d=&quot;M30 0v60M0 30h60&quot; stroke=&quot;%23C9A84C&quot; stroke-width=&quot;0.5&quot;/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');"></div>
+    <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
+      <div class="mb-8 animate-fade-in">
+        <img src="logo.png" alt="Fence Company KC" class="h-36 w-auto mx-auto rounded-lg shadow-2xl mb-8">
+      </div>
+      <h1 class="font-['Playfair_Display',serif] text-5xl md:text-7xl font-900 text-white mb-4 leading-tight animate-fade-in">
+        Kansas City's <span class="text-gold-400">Fence</span> Experts
+      </h1>
+      <p class="text-xl md:text-2xl text-gray-300 mb-4 max-w-2xl mx-auto animate-fade-in-delay">
+        Beauty. Privacy. Protection. <span class="text-gold-400 font-semibold">Perfected.</span>
+      </p>
+      <p class="text-lg text-gray-400 mb-10 max-w-xl mx-auto animate-fade-in-delay">
+        Professional fence installation &amp; repair across the Greater Kansas City area. Family-owned. Quality-driven.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-delay-2">
+        <a href="#quote" class="bg-gold-500 hover:bg-gold-400 text-navy-800 font-extrabold text-lg px-10 py-5 rounded-xl shadow-2xl transition transform hover:scale-105 hover:shadow-gold-500/30">
+          ⚡ GET YOUR INSTANT QUOTE
+        </a>
+        <a href="tel:+18165551234" class="border-2 border-gray-400 hover:border-gold-400 text-white hover:text-gold-400 font-bold text-lg px-10 py-5 rounded-xl transition">
+          📞 Call Us Today
+        </a>
+      </div>
+      <div class="mt-12 flex justify-center gap-8 text-gray-400 text-sm animate-fade-in-delay-2">
+        <div class="flex items-center gap-2"><svg class="w-5 h-5 text-gold-500" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg> 5-Star Rated</div>
+        <div class="flex items-center gap-2"><svg class="w-5 h-5 text-gold-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Licensed &amp; Insured</div>
+        <div class="flex items-center gap-2"><svg class="w-5 h-5 text-gold-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/></svg> Free Estimates</div>
+      </div>
+    </div>
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+      <a href="#quote" class="text-gold-400"><svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg></a>
+    </div>
+  </section>
+
+  <!-- INSTANT QUOTE CALCULATOR -->
+  <section id="quote" class="py-20 bg-gradient-to-b from-navy-800 to-navy-700 relative">
+    <div class="absolute inset-0 opacity-5" style="background-image:repeating-linear-gradient(90deg,#C9A84C 0px,#C9A84C 1px,transparent 1px,transparent 40px),repeating-linear-gradient(0deg,#C9A84C 0px,#C9A84C 1px,transparent 1px,transparent 40px);"></div>
+    <div class="max-w-4xl mx-auto px-4 relative z-10">
+      <div class="text-center mb-12">
+        <span class="inline-block bg-gold-500/20 text-gold-400 font-bold text-sm tracking-widest uppercase px-4 py-2 rounded-full mb-4">⚡ Instant Estimate</span>
+        <h2 class="font-['Playfair_Display',serif] text-4xl md:text-5xl font-bold text-white mb-4">Get Your Quote in <span class="text-gold-400">60 Seconds</span></h2>
+        <p class="text-gray-400 text-lg">No waiting. No hassle. Pick your fence, enter your footage, get a price.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-2xl p-8 md:p-10">
+        <!-- Step Indicator -->
+        <div class="flex items-center justify-center gap-2 mb-10">
+          <div id="step-dot-1" class="w-10 h-10 rounded-full bg-gold-500 text-navy-700 font-bold flex items-center justify-center text-sm">1</div>
+          <div class="w-16 h-1 bg-gray-200 rounded" id="step-bar-1"></div>
+          <div id="step-dot-2" class="w-10 h-10 rounded-full bg-gray-200 text-gray-500 font-bold flex items-center justify-center text-sm">2</div>
+          <div class="w-16 h-1 bg-gray-200 rounded" id="step-bar-2"></div>
+          <div id="step-dot-3" class="w-10 h-10 rounded-full bg-gray-200 text-gray-500 font-bold flex items-center justify-center text-sm">3</div>
+        </div>
+
+        <!-- STEP 1: Fence Type -->
+        <div id="step-1" class="quote-step">
+          <h3 class="text-2xl font-bold text-navy-700 mb-6 text-center">What type of fence do you need?</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <button onclick="selectFenceType('wood-privacy', 'Wood Privacy', 32)" class="fence-type-btn group p-6 border-2 border-gray-200 rounded-xl hover:border-gold-500 hover:shadow-lg transition text-left">
+              <div class="text-3xl mb-3">🪵</div>
+              <div class="font-bold text-navy-700 text-lg">Wood Privacy</div>
+              <div class="text-gray-500 text-sm mt-1">6ft cedar or pine</div>
+              <div class="text-gold-600 font-semibold text-sm mt-2">From $32/linear ft</div>
+            </button>
+            <button onclick="selectFenceType('chain-link', 'Chain Link', 18)" class="fence-type-btn group p-6 border-2 border-gray-200 rounded-xl hover:border-gold-500 hover:shadow-lg transition text-left">
+              <div class="text-3xl mb-3">⛓️</div>
+              <div class="font-bold text-navy-700 text-lg">Chain Link</div>
+              <div class="text-gray-500 text-sm mt-1">4ft–6ft galvanized</div>
+              <div class="text-gold-600 font-semibold text-sm mt-2">From $18/linear ft</div>
+            </button>
+            <button onclick="selectFenceType('wrought-iron', 'Wrought Iron', 45)" class="fence-type-btn group p-6 border-2 border-gray-200 rounded-xl hover:border-gold-500 hover:shadow-lg transition text-left">
+              <div class="text-3xl mb-3">🔩</div>
+              <div class="font-bold text-navy-700 text-lg">Wrought Iron</div>
+              <div class="text-gray-500 text-sm mt-1">Ornamental steel</div>
+              <div class="text-gold-600 font-semibold text-sm mt-2">From $45/linear ft</div>
+            </button>
+            <button onclick="selectFenceType('vinyl', 'Vinyl', 35)" class="fence-type-btn group p-6 border-2 border-gray-200 rounded-xl hover:border-gold-500 hover:shadow-lg transition text-left">
+              <div class="text-3xl mb-3">🏠</div>
+              <div class="font-bold text-navy-700 text-lg">Vinyl</div>
+              <div class="text-gray-500 text-sm mt-1">Low-maintenance PVC</div>
+              <div class="text-gold-600 font-semibold text-sm mt-2">From $35/linear ft</div>
+            </button>
+            <button onclick="selectFenceType('picket', 'Spaced Picket', 25)" class="fence-type-btn group p-6 border-2 border-gray-200 rounded-xl hover:border-gold-500 hover:shadow-lg transition text-left">
+              <div class="text-3xl mb-3">🏡</div>
+              <div class="font-bold text-navy-700 text-lg">Spaced Picket</div>
+              <div class="text-gray-500 text-sm mt-1">Classic American style</div>
+              <div class="text-gold-600 font-semibold text-sm mt-2">From $25/linear ft</div>
+            </button>
+            <button onclick="selectFenceType('custom', 'Custom/Specialty', 50)" class="fence-type-btn group p-6 border-2 border-gray-200 rounded-xl hover:border-gold-500 hover:shadow-lg transition text-left">
+              <div class="text-3xl mb-3">✨</div>
+              <div class="font-bold text-navy-700 text-lg">Custom / Specialty</div>
+              <div class="text-gray-500 text-sm mt-1">Unique designs &amp; combos</div>
+              <div class="text-gold-600 font-semibold text-sm mt-2">From $50/linear ft</div>
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 2: Details -->
+        <div id="step-2" class="quote-step hidden">
+          <h3 class="text-2xl font-bold text-navy-700 mb-6 text-center">Tell us the details</h3>
+          <div class="space-y-6">
+            <div>
+              <label class="block text-sm font-semibold text-navy-700 mb-2">Linear Feet of Fencing</label>
+              <input type="number" id="linear-feet" min="10" max="2000" placeholder="e.g. 150" class="w-full border-2 border-gray-200 rounded-xl px-5 py-4 text-lg focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20 outline-none transition" oninput="calculateEstimate()">
+              <p class="text-gray-400 text-sm mt-1">Not sure? Average residential yard is 150–200 linear feet.</p>
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-navy-700 mb-2">Fence Height</label>
+              <div class="grid grid-cols-3 gap-3">
+                <button onclick="selectHeight(4)" class="height-btn border-2 border-gray-200 rounded-xl py-3 font-semibold hover:border-gold-500 transition">4 ft</button>
+                <button onclick="selectHeight(6)" class="height-btn border-2 border-gold-500 bg-gold-50 rounded-xl py-3 font-semibold text-navy-700">6 ft</button>
+                <button onclick="selectHeight(8)" class="height-btn border-2 border-gray-200 rounded-xl py-3 font-semibold hover:border-gold-500 transition">8 ft</button>
+              </div>
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-navy-700 mb-2">Number of Gates</label>
+              <div class="grid grid-cols-4 gap-3">
+                <button onclick="selectGates(0)" class="gate-btn border-2 border-gray-200 rounded-xl py-3 font-semibold hover:border-gold-500 transition">0</button>
+                <button onclick="selectGates(1)" class="gate-btn border-2 border-gold-500 bg-gold-50 rounded-xl py-3 font-semibold text-navy-700">1</button>
+                <button onclick="selectGates(2)" class="gate-btn border-2 border-gray-200 rounded-xl py-3 font-semibold hover:border-gold-500 transition">2</button>
+                <button onclick="selectGates(3)" class="gate-btn border-2 border-gray-200 rounded-xl py-3 font-semibold hover:border-gold-500 transition">3+</button>
+              </div>
+            </div>
+            <div class="flex justify-between pt-4">
+              <button onclick="goToStep(1)" class="text-gray-500 hover:text-navy-700 font-semibold transition">← Back</button>
+              <button onclick="goToStep(3)" id="step2-next" class="bg-gold-500 hover:bg-gold-600 text-navy-700 font-bold px-8 py-3 rounded-xl transition transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed" disabled>See My Estimate →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 3: Results -->
+        <div id="step-3" class="quote-step hidden">
+          <div class="text-center">
+            <div class="inline-block bg-green-100 text-green-700 font-bold text-sm tracking-widest uppercase px-4 py-2 rounded-full mb-6">✓ Your Instant Estimate</div>
+            <h3 class="text-2xl font-bold text-navy-700 mb-2">
+              <span id="result-type">Wood Privacy Fence</span>
+            </h3>
+            <p class="text-gray-500 mb-8" id="result-details">150 linear feet · 6ft tall · 1 gate</p>
+
+            <div class="bg-navy-700 rounded-2xl p-8 mb-8">
+              <div class="text-gray-400 text-sm mb-2">Estimated Project Cost</div>
+              <div class="text-5xl font-extrabold text-gold-400 mb-2" id="result-price">$4,800 – $5,700</div>
+              <div class="text-gray-400 text-sm">*Final price confirmed after free on-site measurement</div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-4 mb-8 text-sm">
+              <div class="bg-gray-50 rounded-xl p-4">
+                <div class="font-bold text-navy-700">Materials</div>
+                <div class="text-gray-500" id="result-materials">$2,800 – $3,200</div>
+              </div>
+              <div class="bg-gray-50 rounded-xl p-4">
+                <div class="font-bold text-navy-700">Labor</div>
+                <div class="text-gray-500" id="result-labor">$1,700 – $2,100</div>
+              </div>
+              <div class="bg-gray-50 rounded-xl p-4">
+                <div class="font-bold text-navy-700">Gates</div>
+                <div class="text-gray-500" id="result-gates">$300 – $400</div>
+              </div>
+            </div>
+
+            <div class="bg-gold-50 border-2 border-gold-200 rounded-xl p-6 mb-8">
+              <h4 class="font-bold text-navy-700 mb-3">Ready for an exact quote? Let's talk.</h4>
+              <form id="contact-form" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <input type="text" placeholder="Your Name" required class="border border-gray-300 rounded-lg px-4 py-3 focus:border-gold-500 outline-none">
+                  <input type="tel" placeholder="Phone Number" required class="border border-gray-300 rounded-lg px-4 py-3 focus:border-gold-500 outline-none">
+                </div>
+                <input type="email" placeholder="Email Address" required class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:border-gold-500 outline-none">
+                <textarea placeholder="Anything else we should know? (address, special requirements, etc.)" rows="3" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:border-gold-500 outline-none"></textarea>
+                <button type="submit" class="w-full bg-gold-500 hover:bg-gold-600 text-navy-700 font-extrabold text-lg py-4 rounded-xl transition transform hover:scale-[1.02] shadow-lg">
+                  📞 Schedule My Free On-Site Quote
+                </button>
+              </form>
+            </div>
+
+            <button onclick="goToStep(1)" class="text-gray-500 hover:text-navy-700 font-semibold transition">← Start Over</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="text-center mb-16">
+        <span class="inline-block bg-navy-700/10 text-navy-700 font-bold text-sm tracking-widest uppercase px-4 py-2 rounded-full mb-4">What We Build</span>
+        <h2 class="font-['Playfair_Display',serif] text-4xl md:text-5xl font-bold text-navy-700 mb-4">Built Right. Built to Last.</h2>
+        <p class="text-gray-500 text-lg max-w-2xl mx-auto">Every fence we install is backed by quality materials, expert craftsmanship, and a commitment to getting the job done right the first time.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="group bg-gray-50 hover:bg-navy-700 rounded-2xl p-8 transition-all duration-300 hover:shadow-2xl">
+          <div class="text-4xl mb-4">🪵</div>
+          <h3 class="text-xl font-bold text-navy-700 group-hover:text-white mb-3 transition">Wood Privacy Fences</h3>
+          <p class="text-gray-500 group-hover:text-gray-300 transition">Cedar and pine privacy fencing built for durability. Full privacy, beautiful finish, and a fence that stands the test of Kansas City weather.</p>
+          <a href="#quote" class="inline-block mt-4 text-gold-600 group-hover:text-gold-400 font-semibold transition">Get a Quote →</a>
+        </div>
+        <div class="group bg-gray-50 hover:bg-navy-700 rounded-2xl p-8 transition-all duration-300 hover:shadow-2xl">
+          <div class="text-4xl mb-4">🔩</div>
+          <h3 class="text-xl font-bold text-navy-700 group-hover:text-white mb-3 transition">Wrought Iron</h3>
+          <p class="text-gray-500 group-hover:text-gray-300 transition">Elegant ornamental iron fencing that adds curb appeal and security. Custom designs available for residential and commercial properties.</p>
+          <a href="#quote" class="inline-block mt-4 text-gold-600 group-hover:text-gold-400 font-semibold transition">Get a Quote →</a>
+        </div>
+        <div class="group bg-gray-50 hover:bg-navy-700 rounded-2xl p-8 transition-all duration-300 hover:shadow-2xl">
+          <div class="text-4xl mb-4">⛓️</div>
+          <h3 class="text-xl font-bold text-navy-700 group-hover:text-white mb-3 transition">Chain Link</h3>
+          <p class="text-gray-500 group-hover:text-gray-300 transition">Affordable, reliable, and low-maintenance. Ideal for backyards, commercial lots, and pet containment. Vinyl-coated options available.</p>
+          <a href="#quote" class="inline-block mt-4 text-gold-600 group-hover:text-gold-400 font-semibold transition">Get a Quote →</a>
+        </div>
+        <div class="group bg-gray-50 hover:bg-navy-700 rounded-2xl p-8 transition-all duration-300 hover:shadow-2xl">
+          <div class="text-4xl mb-4">🏠</div>
+          <h3 class="text-xl font-bold text-navy-700 group-hover:text-white mb-3 transition">Vinyl Fencing</h3>
+          <p class="text-gray-500 group-hover:text-gray-300 transition">Zero-maintenance fencing that looks great year after year. Won't rot, warp, or need painting. Multiple styles and colors available.</p>
+          <a href="#quote" class="inline-block mt-4 text-gold-600 group-hover:text-gold-400 font-semibold transition">Get a Quote →</a>
+        </div>
+        <div class="group bg-gray-50 hover:bg-navy-700 rounded-2xl p-8 transition-all duration-300 hover:shadow-2xl">
+          <div class="text-4xl mb-4">🏡</div>
+          <h3 class="text-xl font-bold text-navy-700 group-hover:text-white mb-3 transition">Spaced Picket</h3>
+          <p class="text-gray-500 group-hover:text-gray-300 transition">The classic American fence. Define your property line with style. Available in wood, vinyl, and composite materials.</p>
+          <a href="#quote" class="inline-block mt-4 text-gold-600 group-hover:text-gold-400 font-semibold transition">Get a Quote →</a>
+        </div>
+        <div class="group bg-gray-50 hover:bg-navy-700 rounded-2xl p-8 transition-all duration-300 hover:shadow-2xl">
+          <div class="text-4xl mb-4">🔧</div>
+          <h3 class="text-xl font-bold text-navy-700 group-hover:text-white mb-3 transition">Fence Repair</h3>
+          <p class="text-gray-500 group-hover:text-gray-300 transition">Storm damage? Leaning posts? Broken boards? We fix all fence types fast so your property stays secure and looking sharp.</p>
+          <a href="#quote" class="inline-block mt-4 text-gold-600 group-hover:text-gold-400 font-semibold transition">Get a Quote →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section id="why-us" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="text-center mb-16">
+        <span class="inline-block bg-gold-500/20 text-gold-600 font-bold text-sm tracking-widest uppercase px-4 py-2 rounded-full mb-4">The Difference</span>
+        <h2 class="font-['Playfair_Display',serif] text-4xl md:text-5xl font-bold text-navy-700 mb-4">Why Kansas City Trusts Us</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-navy-700 rounded-2xl flex items-center justify-center mx-auto mb-5">
+            <svg class="w-8 h-8 text-gold-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+          </div>
+          <h3 class="font-bold text-navy-700 text-lg mb-2">Licensed &amp; Insured</h3>
+          <p class="text-gray-500">Full coverage on every project. Your property is protected from start to finish.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 bg-navy-700 rounded-2xl flex items-center justify-center mx-auto mb-5">
+            <svg class="w-8 h-8 text-gold-400" fill="currentColor" viewBox="0 0 20 20"><path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z"/></svg>
+          </div>
+          <h3 class="font-bold text-navy-700 text-lg mb-2">Family-Owned</h3>
+          <p class="text-gray-500">We treat every job like it's our own home. Personal attention on every project.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 bg-navy-700 rounded-2xl flex items-center justify-center mx-auto mb-5">
+            <svg class="w-8 h-8 text-gold-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/></svg>
+          </div>
+          <h3 class="font-bold text-navy-700 text-lg mb-2">On-Time, Every Time</h3>
+          <p class="text-gray-500">We show up when we say we will and finish on schedule. Your time matters to us.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 bg-navy-700 rounded-2xl flex items-center justify-center mx-auto mb-5">
+            <svg class="w-8 h-8 text-gold-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <h3 class="font-bold text-navy-700 text-lg mb-2">5-Star Reviews</h3>
+          <p class="text-gray-500">Don't take our word for it. Our customers consistently rate us the best in KC.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="py-16 bg-gold-500">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <h2 class="font-['Playfair_Display',serif] text-3xl md:text-4xl font-bold text-navy-800 mb-4">Your Fence Estimate Is One Click Away</h2>
+      <p class="text-navy-700/80 text-lg mb-8">No pressure. No obligation. Just an honest price for quality work.</p>
+      <a href="#quote" class="inline-block bg-navy-700 hover:bg-navy-800 text-white font-extrabold text-lg px-10 py-5 rounded-xl shadow-2xl transition transform hover:scale-105">
+        ⚡ GET YOUR INSTANT QUOTE
+      </a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div>
+          <span class="inline-block bg-navy-700/10 text-navy-700 font-bold text-sm tracking-widest uppercase px-4 py-2 rounded-full mb-4">About Us</span>
+          <h2 class="font-['Playfair_Display',serif] text-4xl md:text-5xl font-bold text-navy-700 mb-6">Built on Integrity</h2>
+          <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+            Fence Company KC is the dedicated fencing division of <a href="https://integrityconstructionkc.com" target="_blank" class="text-gold-600 hover:text-gold-700 font-semibold underline decoration-gold-300">Integrity Construction KC</a> — a family-owned construction company serving the Greater Kansas City area.
+          </p>
+          <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+            Led by Jordan, our team brings the same quality craftsmanship and attention to detail that Integrity Construction is known for — now focused entirely on giving Kansas City homeowners and businesses the best fencing experience possible.
+          </p>
+          <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+            We believe a great fence starts with honest communication, quality materials, and skilled hands. That's not just our business model — it's our name.
+          </p>
+          <div class="flex flex-wrap gap-6">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 bg-gold-100 rounded-xl flex items-center justify-center">
+                <svg class="w-6 h-6 text-gold-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/></svg>
+              </div>
+              <div>
+                <div class="font-bold text-navy-700">Kansas City Area</div>
+                <div class="text-gray-500 text-sm">KC Metro &amp; Surrounding</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 bg-gold-100 rounded-xl flex items-center justify-center">
+                <svg class="w-6 h-6 text-gold-600" fill="currentColor" viewBox="0 0 20 20"><path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z"/></svg>
+              </div>
+              <div>
+                <div class="font-bold text-navy-700">Family-Owned</div>
+                <div class="text-gray-500 text-sm">Locally Operated</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="bg-navy-700 rounded-2xl p-8 text-white">
+            <img src="logo.png" alt="Fence Company KC" class="w-full max-w-sm mx-auto rounded-lg shadow-xl mb-8">
+            <div class="text-center">
+              <div class="text-gold-400 font-bold text-lg mb-1">A Division of</div>
+              <a href="https://integrityconstructionkc.com" target="_blank" class="text-white hover:text-gold-400 font-bold text-xl transition underline decoration-gold-500/30 hover:decoration-gold-400">
+                Integrity Construction KC
+              </a>
+              <p class="text-gray-400 text-sm mt-2">integrityconstructionkc.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="text-center mb-16">
+        <span class="inline-block bg-gold-500/20 text-gold-600 font-bold text-sm tracking-widest uppercase px-4 py-2 rounded-full mb-4">Reviews</span>
+        <h2 class="font-['Playfair_Display',serif] text-4xl md:text-5xl font-bold text-navy-700 mb-4">What Our Customers Say</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-lg transition">
+          <div class="flex text-gold-500 mb-4">★★★★★</div>
+          <p class="text-gray-600 mb-6 leading-relaxed">"Extremely professional from start to finish. They showed up on time, communicated throughout the entire process, and the fence looks absolutely incredible. Best decision we made for our backyard."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-navy-700 rounded-full flex items-center justify-center text-gold-400 font-bold">M</div>
+            <div>
+              <div class="font-bold text-navy-700">Marcus T.</div>
+              <div class="text-gray-400 text-sm">Overland Park, KS</div>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-lg transition">
+          <div class="flex text-gold-500 mb-4">★★★★★</div>
+          <p class="text-gray-600 mb-6 leading-relaxed">"I got quotes from four companies. Fence Company KC wasn't the cheapest, but they were the most honest about what I needed. The quality difference is obvious — my neighbors keep asking who did it."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-navy-700 rounded-full flex items-center justify-center text-gold-400 font-bold">S</div>
+            <div>
+              <div class="font-bold text-navy-700">Sarah K.</div>
+              <div class="text-gray-400 text-sm">Lee's Summit, MO</div>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-lg transition">
+          <div class="flex text-gold-500 mb-4">★★★★★</div>
+          <p class="text-gray-600 mb-6 leading-relaxed">"Storm took out half our fence on a Thursday. Jordan had a crew out Saturday morning and we were fully fenced again by Monday evening. Courteous, efficient, and the price was fair. Can't ask for more."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-navy-700 rounded-full flex items-center justify-center text-gold-400 font-bold">D</div>
+            <div>
+              <div class="font-bold text-navy-700">David R.</div>
+              <div class="text-gray-400 text-sm">Kansas City, MO</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-navy-900 text-gray-400 pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+        <div class="md:col-span-2">
+          <div class="flex items-center gap-3 mb-4">
+            <img src="logo.png" alt="Fence Company KC" class="h-12 w-auto rounded">
+            <div>
+              <span class="text-gold-400 font-bold text-lg">FENCE COMPANY</span>
+              <span class="text-white font-bold text-lg ml-1">KC</span>
+            </div>
+          </div>
+          <p class="text-gray-500 mb-4 leading-relaxed max-w-md">Professional fence installation and repair serving the Greater Kansas City area. Quality craftsmanship, honest pricing, and fences built to last.</p>
+          <p class="text-gray-600 text-sm">
+            A division of <a href="https://integrityconstructionkc.com" target="_blank" class="text-gold-500 hover:text-gold-400 transition">Integrity Construction KC</a>
+          </p>
+        </div>
+        <div>
+          <h4 class="text-white font-bold mb-4">Services</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#quote" class="hover:text-gold-400 transition">Wood Privacy Fences</a></li>
+            <li><a href="#quote" class="hover:text-gold-400 transition">Wrought Iron</a></li>
+            <li><a href="#quote" class="hover:text-gold-400 transition">Chain Link</a></li>
+            <li><a href="#quote" class="hover:text-gold-400 transition">Vinyl Fencing</a></li>
+            <li><a href="#quote" class="hover:text-gold-400 transition">Spaced Picket</a></li>
+            <li><a href="#quote" class="hover:text-gold-400 transition">Fence Repair</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-bold mb-4">Company</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#about" class="hover:text-gold-400 transition">About Us</a></li>
+            <li><a href="#testimonials" class="hover:text-gold-400 transition">Reviews</a></li>
+            <li><a href="#quote" class="hover:text-gold-400 transition">Get a Quote</a></li>
+            <li><a href="https://integrityconstructionkc.com" target="_blank" class="hover:text-gold-400 transition">Integrity Construction KC</a></li>
+          </ul>
+          <h4 class="text-white font-bold mt-6 mb-3">Service Area</h4>
+          <p class="text-sm">Kansas City, Overland Park, Olathe, Lee's Summit, Independence &amp; surrounding areas</p>
+        </div>
+      </div>
+      <div class="border-t border-navy-700 pt-8 text-center text-sm text-gray-600">
+        <p>&copy; 2026 Fence Company KC. All rights reserved. A division of <a href="https://integrityconstructionkc.com" target="_blank" class="text-gold-500 hover:text-gold-400 transition">Integrity Construction KC</a>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="quote-calculator.js"></script>
+</body>
+</html>

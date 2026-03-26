@@ -1,0 +1,226 @@
+{
+  "metadata": {
+    "source": "menards.com",
+    "scraped_date": "2026-03-25",
+    "prices_valid_through": "2026-03-29",
+    "notes": "Prices are Everyday Low Price (before 11% rebate). All PT lumber is AC2 ground-contact #2."
+  },
+  "lumber": {
+    "2x4x8_pt": {
+      "description": "AC2 2x4x8 #2 Prime Ground Contact Green PT Lumber",
+      "price": 4.99,
+      "sku": "1110818",
+      "url": "https://www.menards.com/main/building-materials/lumber-boards/dimensional-lumber/ac2-reg-2-x-4-2-prime-ground-contact-green-pressure-treated-lumber/1110818/p-1444422742084-c-13125.htm",
+      "used_in": "Most fence types - rails/stringers"
+    },
+    "2x4x10_pt": {
+      "description": "AC2 2x4x10 #2 Prime Ground Contact Green PT Lumber",
+      "price": 6.39,
+      "sku": "1110821",
+      "url": "https://www.menards.com/main/building-materials/lumber-boards/dimensional-lumber/ac2-reg-2-x-4-2-prime-ground-contact-green-pressure-treated-lumber/1110821/p-1444422152055-c-13125.htm",
+      "used_in": "Cedar 3 Split Rail 4' (10' sections)"
+    },
+    "2x6x8_pt": {
+      "description": "AC2 2x6x8 #2 Prime Ground Contact Green PT Lumber",
+      "price": 10.58,
+      "sku": "1111024",
+      "url": "https://www.menards.com/main/building-materials/lumber-boards/dimensional-lumber/ac2-reg-2-x-6-2-prime-ground-contact-green-pressure-treated-lumber/1111024/p-1444422259079-c-13125.htm",
+      "used_in": "4' Pine Cap Trim Lattice"
+    },
+    "2x4x8_cedartone": {
+      "description": "AC2 2x4x8 #1 Prime Ground Contact CedarTone Premium PT Lumber",
+      "price": 7.20,
+      "sku": "1116167",
+      "url": "https://www.menards.com/main/building-materials/lumber-boards/treated-wood-products/treated-boards-decking-lumber-timbers/ac2-reg-2-x-4-x-8-1-prime-ground-contact-cedartone-premium-pressure-treated-lumber/1116167/p-1444422743809-c-13124.htm",
+      "used_in": "6' Stockade CEDARTONE"
+    },
+    "4x4x6_pt": {
+      "description": "AC2 4x4x6 #2 Ground Contact Green PT Timber",
+      "price": 11.83,
+      "sku": "1112201",
+      "url": "https://www.menards.com/main/building-materials/lumber-boards/timbers-logs/ac2-reg-4-x-4-2-ground-contact-green-pressure-treated-timber/1112201/p-1444422501073-c-13131.htm",
+      "used_in": "4' fence posts (4ft fence + 2ft buried)"
+    },
+    "4x4x8_pt": {
+      "description": "AC2 4x4x8 #2 Ground Contact Green PT Timber",
+      "price": 12.18,
+      "sku": "1112214",
+      "url": "https://www.menards.com/main/building-materials/lumber-boards/timbers-logs/ac2-reg-4-x-4-2-ground-contact-green-pressure-treated-timber/1112214/p-1444422036847-c-13131.htm",
+      "used_in": "6' fence posts (6ft fence + 2ft buried)"
+    },
+    "4x4x10_pt": {
+      "description": "AC2 4x4x10 #2 Ground Contact Green PT Timber",
+      "price": 20.67,
+      "sku": "1112227",
+      "url": "https://www.menards.com/main/building-materials/lumber-boards/timbers-logs/ac2-reg-4-x-4-2-ground-contact-green-pressure-treated-timber/1112227/p-1444422740655-c-13131.htm",
+      "used_in": "8' fence posts (8ft fence + 2ft buried)"
+    }
+  },
+  "pickets": {
+    "cedar_1x6x8_dog_ear": {
+      "description": "1x6x8 Cedar Dog Ear Fence Picket (rough sawn)",
+      "price": 5.99,
+      "sku": "1731259",
+      "url": "https://www.menards.com/main/building-materials/fencing/wood-fencing/1-x-6-cedar-dog-ear-fence-picket/1731259/p-1444442566514-c-5774.htm",
+      "used_in": "6' Cedar Stockade, Shadowbox, Horizontal, Pictureframe"
+    },
+    "cedar_1x6x6_dog_ear": {
+      "description": "1x6x6 Cedar Dog Ear Fence Picket",
+      "price": 3.36,
+      "sku": "1731257",
+      "url": "https://www.menards.com/main/building-materials/fencing/wood-fencing/1-x-6-cedar-dog-ear-fence-picket/1731257/p-1444442566480-c-5774.htm",
+      "used_in": "6' Cedar Stockade Japanese, WRC variants"
+    },
+    "cedar_1x6x4_dog_ear": {
+      "description": "1x6x4 Cedar Dog Ear Fence Picket",
+      "price": 2.03,
+      "sku": "1731252",
+      "url": "https://www.menards.com/main/building-materials/fencing/wood-fencing/1-x-6-cedar-dog-ear-fence-picket/1731252/p-1444442567726-c-5774.htm",
+      "used_in": "4' Cedar Horizontal, Picket styles"
+    },
+    "cedar_1x4x5_dog_ear": {
+      "description": "1x4x5 Cedar Dog Ear Fence Picket",
+      "price": 2.56,
+      "sku": "1731404",
+      "url": "https://www.menards.com/main/building-materials/fencing/wood-fencing/1-x-4-x-5-cedar-dog-ear-fence-picket/1731404/p-1444442568103-c-5774.htm",
+      "used_in": "Spaced picket styles"
+    },
+    "cedar_1x8x6_dog_ear": {
+      "description": "1x8x6 Cedar Dog Ear Fence Picket",
+      "price": 5.05,
+      "sku": "1731264",
+      "url": "https://www.menards.com/main/building-materials/fencing/wood-fencing/1-x-8-cedar-dog-ear-fence-picket/1731264/p-1444442567272-c-5774.htm",
+      "used_in": "Wider picket styles"
+    },
+    "cedar_5_4_x6x8_decking": {
+      "description": "5/4 x 6 x 8' Red Cedar Decking",
+      "price": 17.52,
+      "sku": "1072642",
+      "url": "https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072642/p-1444422319232-c-13469.htm",
+      "used_in": "6' Cedar Horizontal (5/4) PM"
+    },
+    "cedar_5_4_x6x6_decking": {
+      "description": "5/4 x 6 x 6' Red Cedar Decking",
+      "price": 13.52,
+      "sku": "1072626",
+      "url": "https://www.menards.com/main/building-materials/lumber-boards/cedar-wood-products/cedar-boards-decking-lumber-timbers/5-4-x-6-red-cedar-decking/1072626/p-1444422033012-c-5674.htm",
+      "used_in": "Potential 5/4 horizontal variant"
+    },
+    "pine_1x6x6_dog_ear": {
+      "description": "AC2 1x6x6 PT Dog Ear Fence Picket",
+      "price": 2.03,
+      "sku": "1732157",
+      "url": "https://www.menards.com/main/building-materials/fencing/wood-fencing/ac2-reg-1-x-6-dog-ear-fence-picket/1732157/p-1444431656085-c-5774.htm",
+      "used_in": "6' Pine Stockade, Shadowbox"
+    },
+    "pine_1x6x8_dog_ear": {
+      "description": "AC2 1x6x8 PT Dog Ear Fence Picket",
+      "price": 4.43,
+      "sku": "1732158",
+      "url": "https://www.menards.com/main/building-materials/fencing/wood-fencing/ac2-reg-1-x-6-dog-ear-fence-picket/1732158/p-1444422143600-c-5774.htm",
+      "used_in": "6' Pine Horizontal (5/4) PM variant"
+    },
+    "pine_1x6x4_dog_ear": {
+      "description": "AC2 1x6x4 PT Dog Ear Fence Picket",
+      "price": 1.59,
+      "sku": "1732156",
+      "url": "https://www.menards.com/main/building-materials/fencing/wood-fencing/ac2-reg-1-x-6-dog-ear-fence-picket/1732156/p-1444422786656-c-5774.htm",
+      "used_in": "4' Pine Privacy Stockade, Picket styles"
+    },
+    "cedartone_1x6x6_dog_ear": {
+      "description": "AC2 1x6x6 CedarTone Premium Dog Ear Fence Picket",
+      "price": 3.29,
+      "sku": "1732160",
+      "url": "https://www.menards.com/main/building-materials/fencing/wood-fencing/ac2-reg-1-x-6-x-6-cedartone-premium-dog-ear-fence-picket/1732160/p-1444422520548-c-5774.htm",
+      "used_in": "6' Stockade CEDARTONE"
+    }
+  },
+  "panels_lattice": {
+    "lattice_4x8_hd_pt": {
+      "description": "AC2 4x8 Heavy Duty Green PT Lattice Panel",
+      "price": 26.68,
+      "sku": "1114334",
+      "url": "https://www.menards.com/main/building-materials/decking-deck-materials/lattice-panels/ac2-reg-4-x-8-heavy-duty-green-pressure-treated-lattice-panel/1114334/p-1444436305361-c-13482.htm",
+      "used_in": "4' Pine Cap Trim Lattice"
+    },
+    "cedar_fence_panel_4x8": {
+      "description": "4x8 Cedar Dog Ear Wood Fence Panel (pre-built)",
+      "price": 62.29,
+      "sku": "1731374",
+      "url": "https://www.menards.com/main/building-materials/fencing/wood-fencing/4-x-8-cedar-dog-ear-wood-fence-panel/1731374/p-1525415424149-c-5774.htm",
+      "used_in": "Reference only - pre-built panel comparison"
+    }
+  },
+  "posts_specialty": {
+    "lifetime_steel_post_8ft": {
+      "description": "8' Lifetime Steel Post - Black (Post Master equivalent)",
+      "price": 35.58,
+      "sku": "ltp80220",
+      "url": "https://www.menards.com/main/building-materials/fencing/fencing-accessories/8-lifetime-steel-post-black/ltp80220/p-1546846277852-c-5764.htm",
+      "used_in": "PM (Post Master) sheets - 6' fences"
+    },
+    "lifetime_steel_post_9ft": {
+      "description": "9' Lifetime Steel Post - Black (Post Master equivalent)",
+      "price": 44.49,
+      "sku": "ltp90220",
+      "url": "https://www.menards.com/main/building-materials/fencing/fencing-accessories/9-lifetime-steel-post-black/ltp90220/p-1642874304376304-c-5764.htm",
+      "used_in": "PM sheets - taller fences"
+    }
+  },
+  "hardware": {
+    "gate_hinge_latch_steel": {
+      "description": "National Hardware Black Steel Gate Hinge & Latch Kit",
+      "price": 29.35,
+      "sku": "N109-015",
+      "url": "https://www.menards.com/main/hardware/gate-hardware/national-hardware-reg-black-steel-gate-hinge-latch-kit/n109-015/p-1489558717434-c-9691.htm",
+      "used_in": "Gate hardware - premium option"
+    },
+    "gate_hinge_latch_standard": {
+      "description": "National Hardware Black Gate Hinge & Latch Kit",
+      "price": 22.23,
+      "sku": "N214-092",
+      "url": "https://www.menards.com/main/hardware/gate-hardware/national-hardware-reg-black-gate-hinge-latch-kit/n214-092/p-1444441567754-c-9691.htm",
+      "used_in": "Gate hardware - mid option"
+    },
+    "gate_hinge_latch_economy": {
+      "description": "National Hardware Black Gate Hinge & Latch Kit",
+      "price": 20.46,
+      "sku": "N343-467",
+      "url": "https://www.menards.com/main/hardware/gate-hardware/national-hardware-reg-black-gate-hinge-latch-kit/n343-467/p-1444441553203-c-9691.htm",
+      "used_in": "Gate hardware - economy option"
+    }
+  },
+  "concrete": {
+    "concrete_mix_60lb": {
+      "description": "Concrete Mix - 60 lb",
+      "price": 3.49,
+      "sku": "1891030",
+      "url": "https://www.menards.com/main/building-materials/concrete-cement-masonry/bagged-concrete-cement-mortar/concrete-mix-60-lb/1891030/p-1444441405889.htm",
+      "used_in": "Standard post setting"
+    },
+    "fast_setting_concrete_50lb": {
+      "description": "Fast Setting Concrete Mix - 50 lbs",
+      "price": 5.99,
+      "sku": "1891111",
+      "url": "https://www.menards.com/main/building-materials/concrete-cement-masonry/bagged-concrete-cement-mortar/fast-setting-concrete-mix-50-lbs/1891111/p-1444441405102-c-5648.htm",
+      "used_in": "Fast post setting option"
+    },
+    "instant_post_concrete_50lb": {
+      "description": "Instant Post Concrete Mix - 50 lbs",
+      "price": 8.89,
+      "sku": "1894027",
+      "url": "https://www.menards.com/main/building-materials/concrete-cement-masonry/bagged-concrete-cement-mortar/instant-post-cement-50-lbs/1894027/p-1444441405362-c-5648.htm",
+      "used_in": "Premium post setting option"
+    }
+  },
+  "price_comparison": {
+    "_comment": "Current Menards prices vs spreadsheet prices for key items",
+    "2x4x8": { "menards_now": 4.99, "sheet_prices": [3.88, 4.37, 4.98, 5.08, 5.49, 5.78, 6.38, 10.98] },
+    "4x4x8": { "menards_now": 12.18, "sheet_prices": [10.68, 12.18, 16.88, 19.88] },
+    "4x4x6": { "menards_now": 11.83, "sheet_prices": [9.60, 10.08, 10.88, 11.08] },
+    "cedar_picket_6ft": { "menards_now": 3.36, "sheet_prices": [3.30, 3.45, 4.20, 4.38, 4.92] },
+    "cedar_picket_8ft": { "menards_now": 5.99, "sheet_prices": [3.45, 4.92, 5.78] },
+    "pine_picket_6ft": { "menards_now": 2.03, "sheet_prices": [1.89, 1.98, 2.38, 2.49, 2.88] },
+    "pine_picket_4ft": { "menards_now": 1.59, "sheet_prices": [1.89, 2.38, 2.88] }
+  }
+}

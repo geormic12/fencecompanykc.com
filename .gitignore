@@ -1,0 +1,7 @@
+# Raw data exports (not needed for site deployment)
+pricing_data.json
+pricing_data_full.json
+pricing_sheet.xlsx
+
+# Claude Code internals
+.claude/

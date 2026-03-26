@@ -1,0 +1,66 @@
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out both;
+}
+
+.animate-fade-in-delay {
+  animation: fadeIn 0.8s ease-out 0.2s both;
+}
+
+.animate-fade-in-delay-2 {
+  animation: fadeIn 0.8s ease-out 0.4s both;
+}
+
+/* Quote step transitions */
+.quote-step {
+  animation: fadeIn 0.4s ease-out both;
+}
+
+/* Fence type button active state */
+.fence-type-btn.active {
+  border-color: #C9A84C;
+  background-color: #fdf9ed;
+  box-shadow: 0 0 0 3px rgba(201, 168, 76, 0.2);
+}
+
+/* Height & gate button active state */
+.height-btn.active,
+.gate-btn.active {
+  border-color: #C9A84C;
+  background-color: #fdf9ed;
+  color: #1B2A4A;
+}
+
+/* Step progress bar fill */
+.step-bar-filled {
+  background-color: #C9A84C;
+  transition: background-color 0.3s;
+}
+
+/* Contact form focus styles */
+#contact-form input:focus,
+#contact-form textarea:focus {
+  border-color: #C9A84C;
+  box-shadow: 0 0 0 3px rgba(201, 168, 76, 0.15);
+}
+
+/* Navbar scroll state */
+.navbar-scrolled {
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Selection color */
+::selection {
+  background-color: #C9A84C;
+  color: #1B2A4A;
+}

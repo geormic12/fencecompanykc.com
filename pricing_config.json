@@ -1,0 +1,168 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-03-25",
+  "company": "Integrity Construction KC",
+
+  "rates": {
+    "labor_per_lf": 16.00,
+    "sales_per_lf": 3.00,
+    "markup_pct": 0.20,
+    "demo_per_lf": 5.00
+  },
+
+  "gate_pricing": {
+    "standard_single": {
+      "description": "Standard walk gate (3-4ft opening)",
+      "hardware": 22.23,
+      "panel_material": 100,
+      "welding": 100,
+      "posts": 24.36,
+      "total": 246.59
+    },
+    "wide_double": {
+      "description": "Wide/double gate for equipment (5-6ft opening)",
+      "hardware": 44.46,
+      "panel_material": 200,
+      "welding": 150,
+      "posts": 24.36,
+      "total": 418.82
+    }
+  },
+
+  "fence_types": {
+    "6ft_pine_stockade": {
+      "display_name": "6' Pressure Treated Pine Stockade (Privacy)",
+      "sheet_tab": "6 Pine Stockade 2",
+      "section_length_ft": 8,
+      "post_height": "4x4x8",
+      "materials_per_section": [
+        { "item": "2x4x8 PT rails", "qty": 3, "price_key": "2x4x8_pt" },
+        { "item": "4x4x8 PT post", "qty": 1, "price_key": "4x4x8_pt" },
+        { "item": "Nails Framing", "qty": 1, "price": 0.60, "fixed": true },
+        { "item": "Nails Finish", "qty": 1, "price": 0.60, "fixed": true },
+        { "item": "Pine Pickets 1x6x6", "qty": 18, "price_key": "pine_picket_6ft" },
+        { "item": "Concrete 60lb", "qty": 1, "price_key": "concrete_60lb" }
+      ]
+    },
+    "6ft_pine_stockade_pm": {
+      "display_name": "6' PT Pine Stockade w/ Post Master",
+      "sheet_tab": "6 Pine Stockade PM",
+      "section_length_ft": 8,
+      "post_height": "lifetime_8ft",
+      "materials_per_section": [
+        { "item": "2x4x8 PT rails", "qty": 3, "price_key": "2x4x8_pt" },
+        { "item": "Lifetime Steel Post 8'", "qty": 1, "price_key": "lifetime_post_8ft" },
+        { "item": "Nails Framing", "qty": 1, "price": 0.60, "fixed": true },
+        { "item": "Nails Finish", "qty": 1, "price": 0.60, "fixed": true },
+        { "item": "Pine Pickets 1x6x6", "qty": 16, "price_key": "pine_picket_6ft" },
+        { "item": "Concrete 60lb", "qty": 1, "price_key": "concrete_60lb" }
+      ]
+    },
+    "6ft_cedar_stockade": {
+      "display_name": "6' Cedar Stockade (Privacy)",
+      "sheet_tab": "6 Cedar Stockade",
+      "section_length_ft": 8,
+      "post_height": "4x4x8",
+      "materials_per_section": [
+        { "item": "2x4x8 PT rails", "qty": 3, "price_key": "2x4x8_pt" },
+        { "item": "4x4x8 PT post", "qty": 1, "price_key": "4x4x8_pt" },
+        { "item": "Nails Framing", "qty": 1, "price": 0.60, "fixed": true },
+        { "item": "Nails Finish", "qty": 1, "price": 0.60, "fixed": true },
+        { "item": "Cedar Pickets 1x6x8", "qty": 16, "price_key": "cedar_picket_8ft" },
+        { "item": "Concrete 60lb", "qty": 1, "price_key": "concrete_60lb" }
+      ]
+    },
+    "6ft_cedar_stockade_pm": {
+      "display_name": "6' Cedar Stockade w/ Post Master",
+      "sheet_tab": "6 Cedar Stockade PM",
+      "section_length_ft": 8,
+      "post_height": "lifetime_8ft",
+      "materials_per_section": [
+        { "item": "2x4x8 PT rails", "qty": 3, "price_key": "2x4x8_pt" },
+        { "item": "Lifetime Steel Post 8'", "qty": 1, "price_key": "lifetime_post_8ft" },
+        { "item": "Nails Framing", "qty": 1, "price": 0.60, "fixed": true },
+        { "item": "Nails Finish", "qty": 1, "price": 0.60, "fixed": true },
+        { "item": "Cedar Pickets 1x6x8", "qty": 16, "price_key": "cedar_picket_8ft" },
+        { "item": "Concrete 60lb", "qty": 1, "price_key": "concrete_60lb" }
+      ]
+    },
+    "6ft_cedar_shadowbox": {
+      "display_name": "6' Cedar Shadowbox",
+      "sheet_tab": "6 Cedar Shadowbox",
+      "section_length_ft": 8,
+      "post_height": "4x4x8",
+      "materials_per_section": [
+        { "item": "2x4x8 PT rails", "qty": 3, "price_key": "2x4x8_pt" },
+        { "item": "4x4x8 PT post", "qty": 1, "price_key": "4x4x8_pt" },
+        { "item": "Nails Framing", "qty": 1, "price": 0.60, "fixed": true },
+        { "item": "Nails Finish", "qty": 1, "price": 0.60, "fixed": true },
+        { "item": "Cedar Pickets 1x6x8", "qty": 24, "price_key": "cedar_picket_8ft" },
+        { "item": "Concrete 60lb", "qty": 1, "price_key": "concrete_60lb" }
+      ]
+    },
+    "4ft_pine_picket": {
+      "display_name": "4' Pine Picket",
+      "sheet_tab": "4 Picket",
+      "section_length_ft": 8,
+      "post_height": "4x4x6",
+      "materials_per_section": [
+        { "item": "2x4x8 PT rails", "qty": 2, "price_key": "2x4x8_pt" },
+        { "item": "4x4x6 PT post", "qty": 1, "price_key": "4x4x6_pt" },
+        { "item": "Nails Framing", "qty": 1, "price": 0.60, "fixed": true },
+        { "item": "Nails Finish", "qty": 1, "price": 0.60, "fixed": true },
+        { "item": "Pine Pickets 1x6x4", "qty": 16, "price_key": "pine_picket_4ft" },
+        { "item": "Concrete 60lb", "qty": 1, "price_key": "concrete_60lb" }
+      ]
+    },
+    "4ft_pine_privacy": {
+      "display_name": "4' Pine Privacy Stockade",
+      "sheet_tab": "4 Pine Privacy Stockade",
+      "section_length_ft": 8,
+      "post_height": "4x4x6",
+      "materials_per_section": [
+        { "item": "2x4x8 PT rails", "qty": 3, "price_key": "2x4x8_pt" },
+        { "item": "4x4x6 PT post", "qty": 1, "price_key": "4x4x6_pt" },
+        { "item": "Nails Framing", "qty": 1, "price": 0.60, "fixed": true },
+        { "item": "Nails Finish", "qty": 1, "price": 0.60, "fixed": true },
+        { "item": "Pine Pickets 1x6x4", "qty": 16, "price_key": "pine_picket_4ft" },
+        { "item": "Concrete 60lb", "qty": 1, "price_key": "concrete_60lb" }
+      ]
+    },
+    "6ft_pine_shadowbox": {
+      "display_name": "6' Pine Shadowbox",
+      "sheet_tab": "6 Pine Shadowbox",
+      "section_length_ft": 8,
+      "post_height": "4x4x8",
+      "materials_per_section": [
+        { "item": "2x4x8 PT rails", "qty": 3, "price_key": "2x4x8_pt" },
+        { "item": "4x4x8 PT post", "qty": 1, "price_key": "4x4x8_pt" },
+        { "item": "Nails Framing", "qty": 1, "price": 0.60, "fixed": true },
+        { "item": "Nails Finish", "qty": 1, "price": 0.60, "fixed": true },
+        { "item": "Pine Pickets 1x6x6", "qty": 24, "price_key": "pine_picket_6ft" },
+        { "item": "Concrete 60lb", "qty": 1, "price_key": "concrete_60lb" }
+      ]
+    }
+  },
+
+  "menards_price_keys": {
+    "2x4x8_pt": { "price": 4.99, "sku": "1110818", "description": "AC2 2x4x8 #2 PT GC" },
+    "2x4x10_pt": { "price": 6.39, "sku": "1110821", "description": "AC2 2x4x10 #2 PT GC" },
+    "2x6x8_pt": { "price": 10.58, "sku": "1111024", "description": "AC2 2x6x8 #2 PT GC" },
+    "4x4x6_pt": { "price": 11.83, "sku": "1112201", "description": "AC2 4x4x6 #2 PT GC" },
+    "4x4x8_pt": { "price": 12.18, "sku": "1112214", "description": "AC2 4x4x8 #2 PT GC" },
+    "4x4x10_pt": { "price": 20.67, "sku": "1112227", "description": "AC2 4x4x10 #2 PT GC" },
+    "cedar_picket_4ft": { "price": 2.03, "sku": "1731252", "description": "1x6x4 Cedar Dog Ear" },
+    "cedar_picket_6ft": { "price": 3.36, "sku": "1731257", "description": "1x6x6 Cedar Dog Ear" },
+    "cedar_picket_8ft": { "price": 5.99, "sku": "1731259", "description": "1x6x8 Cedar Dog Ear" },
+    "pine_picket_4ft": { "price": 1.59, "sku": "1732156", "description": "AC2 1x6x4 PT Dog Ear" },
+    "pine_picket_6ft": { "price": 2.03, "sku": "1732157", "description": "AC2 1x6x6 PT Dog Ear" },
+    "pine_picket_8ft": { "price": 4.43, "sku": "1732158", "description": "AC2 1x6x8 PT Dog Ear" },
+    "cedartone_picket_6ft": { "price": 3.29, "sku": "1732160", "description": "AC2 1x6x6 CedarTone Dog Ear" },
+    "lattice_4x8": { "price": 26.68, "sku": "1114334", "description": "AC2 4x8 HD Lattice Panel" },
+    "cedar_5_4_x6x8": { "price": 17.52, "sku": "1072642", "description": "5/4 x 6 x 8 Red Cedar Decking" },
+    "lifetime_post_8ft": { "price": 35.58, "sku": "ltp80220", "description": "8' Lifetime Steel Post Black" },
+    "lifetime_post_9ft": { "price": 44.49, "sku": "ltp90220", "description": "9' Lifetime Steel Post Black" },
+    "concrete_60lb": { "price": 3.49, "sku": "1891030", "description": "Concrete Mix 60lb" },
+    "gate_hinge_latch": { "price": 22.23, "sku": "N214-092", "description": "National Hardware Gate Hinge & Latch Kit" }
+  }
+}
